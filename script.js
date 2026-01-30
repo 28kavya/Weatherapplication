@@ -3,25 +3,25 @@ function setBackground(weatherCode) {
     console.log("Weather code:", weatherCode);
 
     const day = isDaytime();
-    let image = "/images/clear-day.jpg";
+    let image = "images/clear-day.jpg";
 
     if (weatherCode === 800) {
-        image = day ? "/images/clear-day.jpg" : "/images/clear-night.jpg";
+        image = day ? "images/clear-day.jpg" : "images/clear-night.jpg";
     }
     else if (weatherCode >= 801 && weatherCode <= 804) {
-        image = day ? "/images/cloudy-day.jpg" : "/images/cloudy-night.jpg";
+        image = day ? "images/cloudy-day.jpg" : "images/cloudy-night.jpg";
     }
     else if (weatherCode >= 500 && weatherCode <= 531) {
-        image = "/images/rain.jpg";
+        image = "images/rain.jpg";
     }
     else if (weatherCode >= 200 && weatherCode <= 232) {
-        image = "/images/thunder.jpg";
+        image = "images/thunder.jpg";
     }
     else if (weatherCode >= 600 && weatherCode <= 622) {
-        image = "/images/snow.jpg";
+        image = "images/snow.jpg";
     }
     else if (weatherCode >= 701 && weatherCode <= 781) {
-        image = "/images/fog.jpg";
+        image = "images/fog.jpg";
     }
 
     document.body.style.background =
